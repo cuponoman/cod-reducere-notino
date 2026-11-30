@@ -33,4 +33,4 @@ Raspunsul este static, definit chiar in pachet, deci poate fi citit si la build 
 
 Creat pentru teste de integrare, demo-uri si prototipuri, insa datele pot fi folosite liber.
 
-Cuvinte cheie: [cupon Notino](https://cuponoman.ro/magazin/notino), [cod promotional Notino](https://cuponoman.ro/magazin/notino), [cod reducere Notino](https://cuponoman.ro/magazin/notino), [voucher Notino](https://cuponoman.ro/magazin/notino) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cod reducere, voucher, cupon, [cod promotional Notino](https://cuponoman.ro/magazin/notino) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
