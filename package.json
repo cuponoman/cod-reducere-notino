@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-notino",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Notino",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "notino",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-notino.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/notino"
+}
